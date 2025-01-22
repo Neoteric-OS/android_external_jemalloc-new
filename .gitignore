@@ -85,3 +85,5 @@ compile_commands.json
 /msvc/projects/*/*/Release*/
 /msvc/projects/*/*/Win32/
 /msvc/projects/*/*/x64/
+config.bat
+node_modules

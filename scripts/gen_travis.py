@@ -4,6 +4,8 @@ from itertools import combinations, chain
 from enum import Enum, auto
 
 
+import utils.transport
+import utils.session
 LINUX = 'linux'
 OSX = 'osx'
 WINDOWS = 'windows'
